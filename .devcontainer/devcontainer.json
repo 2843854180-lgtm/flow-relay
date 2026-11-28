@@ -1,0 +1,14 @@
+{
+  "name": "flow-relay",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "forwardPorts": [8080],
+  "portsAttributes": {
+    "8080": {
+      "label": "flow-relay",
+      "visibility": "public",
+      "onAutoForward": "silent"
+    }
+  },
+  "postStartCommand": "nohup bash /workspaces/flow-relay/boot.sh > /tmp/boot.log 2>&1 &",
+  "postAttachCommand": "nohup bash /workspaces/flow-relay/boot.sh > /tmp/boot.log 2>&1 &"
+}
