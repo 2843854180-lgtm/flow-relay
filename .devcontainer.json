@@ -1,0 +1,14 @@
+﻿{
+  "name": "flow-relay",
+  "image": "mcr.microsoft.com/devcontainers/base:bookworm",
+  "forwardPorts": [8080],
+  "portsAttributes": {
+    "8080": {
+      "label": "flow-relay",
+      "visibility": "public",
+      "onAutoForward": "silent"
+    }
+  },
+  "postStartCommand": "nohup node /workspaces/flow-relay/relay.js > /tmp/relay.log 2>&1 &",
+  "postAttachCommand": "nohup node /workspaces/flow-relay/relay.js > /tmp/relay.log 2>&1 &"
+}
