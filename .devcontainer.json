@@ -9,6 +9,6 @@
       "onAutoForward": "silent"
     }
   },
-  "postStartCommand": "nohup node /workspaces/flow-relay/relay.js > /tmp/relay.log 2>&1 &",
-  "postAttachCommand": "nohup node /workspaces/flow-relay/relay.js > /tmp/relay.log 2>&1 &"
+  "postStartCommand": "nohup bash /workspaces/flow-relay/boot.sh > /tmp/boot.log 2>&1 &",
+  "postAttachCommand": "nohup bash /workspaces/flow-relay/boot.sh > /tmp/boot.log 2>&1 &"
 }
